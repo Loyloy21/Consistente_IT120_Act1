@@ -49,3 +49,73 @@ $
 
 git add. 
 git commit -m "initial commit"
+
+consi@Leonard MINGW64 ~/documents/Consistente_IT120_Act1 (master)
+$ git checkout Consistente_B1
+Switched to branch 'Consistente_B1'
+
+consi@Leonard MINGW64 ~/documents/Consistente_IT120_Act1 (Consistente_B1)
+$ git merge master
+Updating 982d29e..7a9885f
+Fast-forward
+ Background.txt |  1 +
+ Education.txt  |  4 ++++
+ Profile.txt    |  7 +++++++
+ Readme.txt     | 51 +++++++++++++++++++++++++++++++++++++++++++++++++++
+ 4 files changed, 63 insertions(+)
+
+consi@Leonard MINGW64 ~/documents/Consistente_IT120_Act1 (Consistente_B1)
+$
+
+git add Profile.txt
+git add Readme.txt
+git commit -m "New insertion"
+
+consi@Leonard MINGW64 ~/documents/Consistente_IT120_Act1 (Consistente_B1)
+$ git checkout Consistente_B2
+Switched to branch 'Consistente_B2'
+
+consi@Leonard MINGW64 ~/documents/Consistente_IT120_Act1 (Consistente_B2)
+$ git merge master
+Updating 982d29e..7a9885f
+Fast-forward
+ Background.txt |  1 +
+ Education.txt  |  4 ++++
+ Profile.txt    |  7 +++++++
+ Readme.txt     | 51 +++++++++++++++++++++++++++++++++++++++++++++++++++
+ 4 files changed, 63 insertions(+)
+
+consi@Leonard MINGW64 ~/documents/Consistente_IT120_Act1 (Consistente_B2)
+$ git checkout Consistente_B1 -- Readme.txt
+
+consi@Leonard MINGW64 ~/documents/Consistente_IT120_Act1 (Consistente_B2)
+$
+
+git add Education.txt
+git add Readme.txt
+git commit -m "New insertion"
+
+consi@Leonard MINGW64 ~/documents/Consistente_IT120_Act1 (Consistente_B2)
+$ git checkout Consistente_B3
+Switched to branch 'Consistente_B3'
+
+consi@Leonard MINGW64 ~/documents/Consistente_IT120_Act1 (Consistente_B3)
+$ git merge master
+Updating 982d29e..7a9885f
+Fast-forward
+ Background.txt |  1 +
+ Education.txt  |  4 ++++
+ Profile.txt    |  7 +++++++
+ Readme.txt     | 51 +++++++++++++++++++++++++++++++++++++++++++++++++++
+ 4 files changed, 63 insertions(+)
+
+consi@Leonard MINGW64 ~/documents/Consistente_IT120_Act1 (Consistente_B3)
+$ git checkout Consistente_B2 -- Readme.txt
+
+consi@Leonard MINGW64 ~/documents/Consistente_IT120_Act1 (Consistente_B3)
+$ git rm Test.py
+rm 'Test.py'
+
+git add Background.txt
+git add Readme.txt
+git commit -m "New insertion"
