@@ -5,3 +5,9 @@ Gender: Male
 Age: 20
 Birthday: April 8, 2005
 Contacts: 09356313342
+Birth of Place: Esperanza Agusan del Sur
+Religion: Catholic
+Father's Name: Leodil Consistente
+Occupation: Part timer
+Mother's Name:
+Occupation: House wife
